@@ -50,7 +50,7 @@ print("⏳ جاري تحميل النموذج والذاكرة...")
 class ONNXEmbedder:
     def __init__(self, repo_id="oi0xd/rag-embed-onnx"):
         print("⏳ تحميل نموذج ONNX...")
-        model_path = hf_hub_download(repo_id=repo_id, filename="model.onnx")
+        model_path = hf_hub_download(repo_id=repo_id, filename="model_int8.onnx")
         tokenizer_path = hf_hub_download(repo_id=repo_id, filename="tokenizer.json")
         
         self.session = ort.InferenceSession(model_path, providers=["CPUExecutionProvider"])

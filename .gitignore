@@ -26,3 +26,6 @@ chroma_db/
 
 # مجلد نموذج ONNX المحلي (يتم تحميله من Hugging Face بدلاً من رفعه لـ GitHub)
 onnx_model/
+
+# ملفات نموذج ONNX المضغوطة (يتم رفعها إلى Hugging Face ولا تُرفع لـ GitHub)
+*.onnx
